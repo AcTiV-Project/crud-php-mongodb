@@ -33,3 +33,5 @@ The system is designed for applications that require scalability and dynamic dat
 ##Project Objective
 
 Demonstrate knowledge of NoSQL databases, CRUD operations, and backend development using MongoDB.
+
+![Vista previa del proyecto](image/home.png)
